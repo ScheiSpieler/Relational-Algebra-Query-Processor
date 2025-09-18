@@ -1,0 +1,23 @@
+Selection:
+σAge > 30(Employees)
+
+Projection:
+πName(σAge > 28(Employees))
+
+Natural Join:
+(Employees) ⋈ (Departments)
+
+Theta Join:
+(Employees) ⋈_{Employees.Dept = Departments.Dept} (Departments)
+
+Projection After Join:
+project Name, DName ( join(Employees, Departments) on Employees.Dept = Departments.Dept )
+
+Union:
+(πName(Employees)) ⋃ (πName(Employees))
+
+Difference:
+(πName(Employees)) − (πName(σAge > 28(Employees)))
+
+Nest Query:
+πEID, Name (σDName = "Sales" ( (Employees) ⋈ (Departments) ))

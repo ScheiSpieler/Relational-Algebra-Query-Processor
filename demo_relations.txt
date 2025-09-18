@@ -1,0 +1,10 @@
+Employees (EID, Name, Age, Dept) = {
+  E1, John, 32, D1
+  E2, Alice, 28, D2
+  E3, Bob, 29, D1
+}
+
+Departments (Dept, DName) = {
+  D1, Sales
+  D2, Engineering
+}
